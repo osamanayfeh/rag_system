@@ -51,3 +51,23 @@ For example:
 ```env
 OPENAI_API_KEY=your_openai_api_key
 ```
+
+## Run the FastAPI Server
+
+Start the FastAPI server using Uvicorn:
+
+```bash
+uvicorn main:app --reload --host 0.0.0.0 --port 5000
+```
+
+The API will be available at:
+
+```text
+http://localhost:5000
+```
+
+## POSTMAN Collection
+
+Download the Postman collection from:
+
+[`assets/mini-rag-app.postman_collection.json`](assets/mini-rag-app.postman_collection.json)
