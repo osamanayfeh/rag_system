@@ -21,3 +21,33 @@ conda create -n mini-rag python=3.8
 ```bash
 conda activate mini-rag
 ```
+
+### (Optional) Setup your command line interface for better readability
+
+```bash
+export PS1="\\[\033[01;32m\\]\u@\h:\w\n\\[\033[00m\\]\\$ "
+```
+
+## Installation
+
+### Install the required packages
+
+```bash
+pip install -r requirements.txt
+```
+
+### Setup the environment variables
+
+Copy the example environment file:
+
+```bash
+cp .env.example .env
+```
+
+Set the value of `OPENAI_API_KEY` in the `.env` file.
+
+For example:
+
+```env
+OPENAI_API_KEY=your_openai_api_key
+```
