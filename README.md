@@ -19,7 +19,7 @@ conda create -n mini-rag python=3.8
 3. Activate the environment:
 
 ```bash
-conda activate mini-rag
+conda activate mini-rag-app
 ```
 
 ### (Optional) Setup your command line interface for better readability
@@ -57,7 +57,7 @@ OPENAI_API_KEY=your_openai_api_key
 Start the FastAPI server using Uvicorn:
 
 ```bash
-uvicorn main:app --reload --host 0.0.0.0 --port 5000
+uvicorn src.main:app --reload --host 0.0.0.0 --port 5000
 ```
 
 The API will be available at:
